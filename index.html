@@ -1,0 +1,118 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CarePoint Clinic</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="container nav">
+    <h2>✚ CarePoint Clinic</h2>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#team">Our Team</a>
+      <a href="#hours">Opening Hours</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero" id="home">
+  <div class="container">
+    <h1>Healthcare That Puts You First</h1>
+    <p>Friendly and dependable healthcare for you and your family.</p>
+    <a href="#contact" class="btn">Book an Appointment</a>
+
+    <div id="openStatus" class="status">
+      Checking opening status...
+    </div>
+  </div>
+</section>
+
+<section id="about" class="container">
+  <h2>About Our Clinic</h2>
+  <p>
+    CarePoint Clinic provides quality healthcare services
+    with a focus on patient comfort and wellbeing.
+  </p>
+</section>
+
+<section id="services" class="soft">
+  <div class="container">
+    <h2>Our Services</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>General Consultation</h3>
+        <p>Professional medical consultations.</p>
+      </div>
+      <div class="card">
+        <h3>Health Screening</h3>
+        <p>Routine health checks and assessments.</p>
+      </div>
+      <div class="card">
+        <h3>Medication Support</h3>
+        <p>Medication information and guidance.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="team" class="container">
+  <h2>Meet Our Healthcare Team</h2>
+  <div class="cards">
+    <div class="card">
+      <h3>Dr. Ada Okafor</h3>
+      <p>Medical Officer</p>
+    </div>
+    <div class="card">
+      <h3>Chinedu Eze</h3>
+      <p>Pharmacist</p>
+    </div>
+    <div class="card">
+      <h3>Mary James</h3>
+      <p>Nursing Officer</p>
+    </div>
+  </div>
+</section>
+
+<section id="hours" class="soft">
+  <div class="container">
+    <h2>Opening Hours</h2>
+    <div id="hoursList"></div>
+  </div>
+</section>
+
+<section id="contact" class="container">
+  <h2>Contact Us</h2>
+  <p>Address: 12 Health Avenue, Port Harcourt</p>
+  <p>Phone: +234 800 000 0000</p>
+  <p>Email: hello@example.com</p>
+
+  <h2>Appointment / Enquiry</h2>
+  <form id="enquiryForm">
+    <input type="text" id="name"
+      placeholder="Your Name" required>
+
+    <input type="email" id="email"
+      placeholder="Your Email" required>
+
+    <textarea id="message"
+      placeholder="Your Message" required></textarea>
+
+    <button type="submit">Send Enquiry</button>
+  </form>
+</section>
+
+<footer>
+  <p>&copy; 2026 CarePoint Clinic. All Rights Reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
