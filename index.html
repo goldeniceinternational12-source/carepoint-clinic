@@ -1,118 +1,279 @@
-
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
+
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>CarePoint Clinic</title>
-  <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Healing Heaven Medical Center</title>
+    <meta name="description"
+        content="Healing Heaven Medical Center, Port Harcourt: family clinic and pharmacy. See our services, meet our team, check opening hours and request an appointment.">
+
+    <!-- FAVICON -->
+    <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon.png">
+
+    <!-- EXTERNAL LINKS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./style.css">
 </head>
+
 <body>
+    <!-- NAVIGATION BAR -->
+    <header class="navbar">
+        <nav aria-label="Main">
+            <a href="#home" class="brand-logo">
+                <img src="./header-logo.png" alt="Healing Heaven Medical Center logo" width="160" height="48">
+            </a>
 
-<header>
-  <div class="container nav">
-    <h2>✚ CarePoint Clinic</h2>
-    <nav>
-      <a href="#home">Home</a>
-      <a href="#about">About</a>
-      <a href="#services">Services</a>
-      <a href="#team">Our Team</a>
-      <a href="#hours">Opening Hours</a>
-      <a href="#contact">Contact</a>
-    </nav>
-  </div>
-</header>
+            <!-- Hamburger button (visible on phones only) -->
+            <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
 
-<section class="hero" id="home">
-  <div class="container">
-    <h1>Healthcare That Puts You First</h1>
-    <p>Friendly and dependable healthcare for you and your family.</p>
-    <a href="#contact" class="btn">Book an Appointment</a>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#home">HOME</a></li>
+                <li><a href="#about">ABOUT</a></li>
+                <li><a href="#services">SERVICES</a></li>
+                <li><a href="#team">OUR TEAM</a></li>
+                <li><a href="#hours">HOURS</a></li>
+                <li><a href="#contact">CONTACT</a></li>
+            </ul>
+        </nav>
+    </header>
 
-    <div id="openStatus" class="status">
-      Checking opening status...
-    </div>
-  </div>
-</section>
+    <main>
+        <!-- HOME -->
+        <div class="wrap" id="home">
+            <div class="hero">
+                <div>
+                    <h1>
+                        Care close to home, with doors that open when you need them.
+                    </h1>
+                    <p>
+                        Healing Heaven Medical Center is a family clinic with its own
+                        pharmacy. See what we offer, meet your care team, and check right
+                        now whether we are open.
+                    </p>
+                    <div class="actions">
+                        <a class="btn" href="#book">Request an appointment</a>
+                        <a class="btn alt" href="#hours">See opening hours</a>
+                    </div>
+                </div>
 
-<section id="about" class="container">
-  <h2>About Our Clinic</h2>
-  <p>
-    CarePoint Clinic provides quality healthcare services
-    with a focus on patient comfort and wellbeing.
-  </p>
-</section>
+                <!-- Filled in by script.js (Open Now / Closed indicator) -->
+                <div class="status-card" aria-live="polite">
+                    <div id="status-list"></div>
+                    <p class="clock" id="clock"></p>
+                </div>
+            </div>
+        </div>
 
-<section id="services" class="soft">
-  <div class="container">
-    <h2>Our Services</h2>
-    <div class="cards">
-      <div class="card">
-        <h3>General Consultation</h3>
-        <p>Professional medical consultations.</p>
-      </div>
-      <div class="card">
-        <h3>Health Screening</h3>
-        <p>Routine health checks and assessments.</p>
-      </div>
-      <div class="card">
-        <h3>Medication Support</h3>
-        <p>Medication information and guidance.</p>
-      </div>
-    </div>
-  </div>
-</section>
+        <!-- ABOUT -->
+        <section id="about" class="alt-bg">
+            <div class="wrap two">
+                <div>
+                    <h2>About Healing Heaven</h2>
+                    <p>
+                        We opened our doors to give neighbours a place for dependable
+                        everyday healthcare: a doctor who knows your name, a pharmacist
+                        who explains your medicines, and a team that answers the phone.
+                    </p>
+                    <p>
+                        Our clinic and pharmacy share one building, so you can see a
+                        doctor and collect your prescription in the same visit.
+                    </p>
+                </div>
+                <ul class="facts">
+                    <li>
+                        <strong>Family medicine</strong> for children, adults and older
+                        patients
+                    </li>
+                    <li>
+                        <strong>In-house pharmacy</strong> with prescriptions and
+                        over-the-counter care
+                    </li>
+                    <li>
+                        <strong>Same-day visits</strong> for urgent but non-emergency
+                        problems
+                    </li>
+                </ul>
+            </div>
+        </section>
 
-<section id="team" class="container">
-  <h2>Meet Our Healthcare Team</h2>
-  <div class="cards">
-    <div class="card">
-      <h3>Dr. Ada Okafor</h3>
-      <p>Medical Officer</p>
-    </div>
-    <div class="card">
-      <h3>Chinedu Eze</h3>
-      <p>Pharmacist</p>
-    </div>
-    <div class="card">
-      <h3>Mary James</h3>
-      <p>Nursing Officer</p>
-    </div>
-  </div>
-</section>
+        <!-- SERVICES -->
+        <section id="services">
+            <div class="wrap">
+                <h2>Services</h2>
+                <div class="grid">
+                    
+                    <div class="childhealth-card">
+                        <span class="tag">Clinic</span>
+                        <h3>Child health and vaccines</h3>
+                        <p>Growth checks, immunisations and care for little ones.</p>
+                    </div>
+                    <div class="maternal-care-card">
+                        <span class="tag">Clinic</span>
+                        <h3>Maternal care</h3>
+                        <p>Antenatal reviews, advice and referrals.</p>
+                    </div>
+                    <div class="lab-test-card">
+                        <span class="tag">Clinic</span>
+                        <h3>Lab tests</h3>
+                        <p>Malaria, blood sugar, blood pressure and routine screening.</p>
+                    </div>
+                    <div class="prescription-card">
+                        <span class="tag">Pharmacy</span>
+                        <h3>Prescription filling</h3>
+                        <p>Medicines dispensed with dosage guidance.</p>
+                    </div>
+                    <div class="reviews-card">
+                        <span class="tag">Pharmacy</span>
+                        <h3>Medication reviews</h3>
+                        <p>Ask a pharmacist about side effects and interactions.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
 
-<section id="hours" class="soft">
-  <div class="container">
-    <h2>Opening Hours</h2>
-    <div id="hoursList"></div>
-  </div>
-</section>
+        <!-- TEAM -->
+        <section id="team" class="alt-bg">
+            <div class="wrap">
+                <h2>Doctors and pharmacists</h2>
+                <div class="grid">
+                    <div class="card">
+                        <div class="avatar1">
+                         <span></span>
+                        </div>
+                        <h3>Dr. Amaka Okafor</h3>
+                        <p class="role">Medical Director, family physician</p>
+                        <p>
+                            Twelve years caring for families and managing long-term
+                            conditions.
+                        </p>
+                    </div>
+                    <div class="card">
+                        <div class="avatar2">
+                         <span></span>
+                        </div>
+                        <h3>Dr. Ibrahim Bello</h3>
+                        <p class="role">Paediatrician</p>
+                        <p>Child health, vaccination and growth monitoring.</p>
+                    </div>
+                    <div class="card">
+                        <div class="avatar3">
+                            <span></span>
+                        </div>
+                        <h3>Pharm. Chidi Eze</h3>
+                        <p class="role">Head pharmacist</p>
+                        <p>Prescriptions, medicine safety and patient counselling.</p>
+                    </div>
+                    <div class="card">
+                        <div class="avatar4">
+                            <span></span>
+                        </div>
+                        <h3>Nurse Grace Tamuno</h3>
+                        <p class="role">Lead nurse</p>
+                        <p>Triage, vital signs, injections and wound care.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
 
-<section id="contact" class="container">
-  <h2>Contact Us</h2>
-  <p>Address: 12 Health Avenue, Port Harcourt</p>
-  <p>Phone: +234 800 000 0000</p>
-  <p>Email: hello@example.com</p>
+        <!-- OPENING HOURS (table body is built by script.js) -->
+        <section id="hours">
+            <div class="wrap">
+                <h2>Opening hours</h2>
+                <div class="scroll">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th scope="col">Day</th>
+                                <th scope="col">Clinic</th>
+                                <th scope="col">Pharmacy</th>
+                            </tr>
+                        </thead>
+                        <tbody id="hours-body"></tbody>
+                    </table>
+                </div>
+                <p class="note">
+                    Times shown are local to the clinic. Public holiday hours may
+                    differ, so please call ahead.
+                </p>
+            </div>
+        </section>
 
-  <h2>Appointment / Enquiry</h2>
-  <form id="enquiryForm">
-    <input type="text" id="name"
-      placeholder="Your Name" required>
+        <!-- CONTACT -->
+        <section id="contact" class="alt-bg">
+            <div class="wrap two">
+                <div>
+                    <h2>Find us</h2>
+                    <dl>
+                        <dt>Address</dt>
+                        <dd>No. 15 Down the Street, Port Harcourt, Rivers State.</dd>
+                        <dt>Phone</dt>
+                        <dd><a href="tel:+2340000000000">+234 000 000 0000</a></dd>
+                        <dt>Pharmacy line</dt>
+                        <dd><a href="tel:+2340000000001">+234 000 000 0001</a></dd>
+                        <dt>Email</dt>
+                        <dd>
+                            <a href="mailto:info@healingheavenmedicalcenter.com">info@healingheavenmedicalcenter.com</a>
+                        </dd>
+                    </dl>
+                    <p class="emergency">
+                        In an emergency, call your local emergency number or go to the
+                        nearest emergency room. Do not wait for us to open.
+                    </p>
+                </div>
+                
+            </div>
+        </section>
 
-    <input type="email" id="email"
-      placeholder="Your Email" required>
+        <!-- APPOINTMENT / ENQUIRY -->
+        <section id="book">
+            <div class="wrap two">
+                <div>
+                    <h2>Request an appointment or ask a question</h2>
+                    <p>
+                        Tell us what you need and we will reply during opening hours. For
+                        anything urgent, please phone us.
+                    </p>
+                </div>
+                <form id="enquiry" novalidate>
+                    <label for="kind">I would like to</label>
+                    <select id="kind" name="kind">
+                        <option>Book an appointment</option>
+                        <option>Ask a question</option>
+                        <option>Check a medicine</option>
+                    </select>
+                    <label for="name">Full name</label>
+                    <input id="name" name="name" type="text" autocomplete="name" />
+                    <label for="phone">Phone number</label>
+                    <input id="phone" name="phone" type="tel" autocomplete="tel" />
+                    <label for="date">Preferred date (for appointments)</label>
+                    <input id="date" name="date" type="date" />
+                    <label for="note">Message</label>
+                    <textarea id="note" name="note">Write Your Message here!</textarea>
+                    <p class="err" id="err" role="alert" hidden></p>
+                    <p class="form-actions">
+                        <button class="btn" type="submit">Send request</button>
+                    </p>
+                    <div class="msg" id="done" hidden role="status"></div>
+                </form>
+            </div>
+        </section>
+    </main>
 
-    <textarea id="message"
-      placeholder="Your Message" required></textarea>
+    <footer>
+        <div class="wrap">
+            &copy; <span id="year"></span> Healing Heaven Medical Center.<br />All
+            rights reserved.
+        </div>
+    </footer>
 
-    <button type="submit">Send Enquiry</button>
-  </form>
-</section>
-
-<footer>
-  <p>&copy; 2026 CarePoint Clinic. All Rights Reserved.</p>
-</footer>
-
-<script src="script.js"></script>
+    <script src="./script.js" defer></script>
 </body>
+
 </html>
